@@ -42,7 +42,6 @@
 ├── entities.py       # 탱크, 탄환, 레이저
 ├── augments.py       # 증강 목록과 증강 선택 화면
 ├── map_data.py       # 맵 구성
-├── requirements.txt
 └── assets/           # 증강 아이콘, 카드 틀, 효과음, 배경 음악, 글꼴
 ```
 
